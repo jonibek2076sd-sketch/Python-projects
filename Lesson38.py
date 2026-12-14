@@ -1,0 +1,6 @@
+words = ["Python", "is", "easy"]
+
+
+
+
+
